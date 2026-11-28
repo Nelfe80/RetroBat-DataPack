@@ -32,7 +32,27 @@
           "aa84092ee0bd968723255d00b12b20a4901771b53e38ee83c7b865f9c57041a9"
         ]
       },
-      "min_api": "1.9.227"
+      "min_api": "1.9.227",
+      "fiche": {
+        "genre": "strategy",
+        "players": { "min": 2, "max": 4 },
+        "source_game": {
+          "fr": "Dune II - The Battle for Arrakis, version Europe",
+          "en": "Dune II - The Battle for Arrakis, Europe version",
+          "es": "Dune II - The Battle for Arrakis, versión europea",
+          "ja": "Dune II - The Battle for Arrakis（ヨーロッパ版）",
+          "ko": "Dune II - The Battle for Arrakis (유럽판)",
+          "zh": "Dune II - The Battle for Arrakis（欧洲版）"
+        },
+        "summary": {
+          "fr": "Le grand jeu de stratégie en temps réel de la Mega Drive, rendu jouable de 2 à 4 joueurs en réseau : chaque joueur prend la place d'une faction que l'ordinateur dirigeait, et chaque borne affiche sa propre vue. Dépose ta version Europe du jeu : ta borne crée elle-même le jeu patché, qui n'est jamais distribué.",
+          "en": "The great real-time strategy game of the Mega Drive, made playable by 2 to 4 players over the network: each player takes the place of a faction the computer used to control, and each cabinet shows its own view. Add your Europe version of the game: your cabinet builds the patched game itself, and it is never distributed.",
+          "es": "El gran juego de estrategia en tiempo real de Mega Drive, jugable de 2 a 4 jugadores en red: cada jugador ocupa el lugar de una facción que antes controlaba la máquina, y cada máquina muestra su propia vista. Añade tu versión europea del juego: tu máquina crea ella misma el juego parcheado, que nunca se distribuye.",
+          "ja": "メガドライブの名作リアルタイムストラテジーを、ネットワークで2〜4人が遊べるようにしました。各プレイヤーはこれまでコンピューターが操っていた勢力を担当し、各筐体はそれぞれ自分の視点を表示します。お手持ちのヨーロッパ版を追加してください。パッチを当てたゲームは筐体自身が作成し、配布されることはありません。",
+          "ko": "메가 드라이브의 명작 실시간 전략 게임을 네트워크로 2~4명이 함께 즐길 수 있게 했습니다. 각 플레이어는 원래 컴퓨터가 조종하던 세력을 맡고, 각 기기는 자신만의 화면을 보여 줍니다. 가지고 있는 유럽판 게임을 추가하세요. 패치된 게임은 기기가 직접 만들며 절대 배포되지 않습니다.",
+          "zh": "Mega Drive 上的经典即时战略游戏，现在可通过网络供 2 至 4 名玩家同玩：每位玩家接替原本由电脑控制的一个势力，每台机器显示各自的视角。添加你拥有的欧洲版游戏：打过补丁的游戏由你的机器自行生成，绝不会被分发。"
+        }
+      }
     }
   ]
 }
