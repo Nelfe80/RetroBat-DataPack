@@ -1,4 +1,14 @@
 -- mem-curator v5.0.0 (2026-10-30) profile=wrapper
+-- 2026-11-29 : CODES SECRETS DE L'ECRAN TITRE REFUSES (LEVEL_CHEAT_ACTIVATED : cheats = true, le site refuse). Banc du 29/11
+-- (coeur FBNeo abea9d81 sans fenetre, rbisland rev 1 + cchip.zip, codes tapes sur l'ecran titre sans credit, puis la piece).
+-- Le jeu lit 8 entrees (0x10D09C..A3, valeurs de port inversees), les compare a une table de la ROM programme (0x2E96, dix
+-- codes de 8 octets) et range (indice+1)*4 dans le mot 0x10D0A6 ; a la PIECE, la routine 0x2AAA efface le long 0x10D096 puis
+-- y leve un bit selon le code : 0x01 chaussures rapides, 0x02 double arc-en-ciel, 0x04 arcs-en-ciel rapides, 0x08 continuer apres
+-- l'ile 5, 0x10 10 000 000 de points, 0x20 butin en sacs d'argent (0x28 = continuer + argent). L'octet 0x10D099 vaut 0 sans code
+-- (demo, attract, partie ordinaire : 0 sur tout le banc) ; le START recopie le long dans les drapeaux du joueur (0x10D03E).
+-- Les trois indices (A, B, C) ne levent AUCUN drapeau (seul le mot 0x10D0A6 passe a 0x10, 0x14, 0x18) : ils n'affichent
+-- qu'une page de texte, donc aucune ligne ici. Le code du double arc-en-ciel est D S START A S G A D (la sixieme entree
+-- est GAUCHE, pas START : la table de la ROM fait foi sur les guides).
 return {
   game = {
     title = "Rainbow Islands",
@@ -23,6 +33,18 @@ return {
         { address=0X10E1FF, type="u8", condition="increase", max=1, action="GAIN_LIFE", desc="Lives increased" },
         { address=0X10E1FF, type="u8", condition="decrease", max=1, action="LOSE_LIFE", desc="Lives decreased" },
         { address=0X10E1FF, type="u8", condition="eq", value=0XFF, action="LOSE_LIFE", desc="Last life lost (counter 0 -> 255)" },
+      },
+    },
+    game_mode = {
+      -- Codes secrets de l'ecran titre : la partie porte cheats = true, le site la refuse (rules.cheats = forbidden).
+      title_codes = {
+        { address=0X10D099, type="u8", condition="eq", value=0X01, action="LEVEL_CHEAT_ACTIVATED", desc="Code: permanent fast shoes (title screen)" },
+        { address=0X10D099, type="u8", condition="eq", value=0X02, action="LEVEL_CHEAT_ACTIVATED", desc="Code: permanent double rainbow (title screen)" },
+        { address=0X10D099, type="u8", condition="eq", value=0X04, action="LEVEL_CHEAT_ACTIVATED", desc="Code: permanent fast rainbows (title screen)" },
+        { address=0X10D099, type="u8", condition="eq", value=0X08, action="LEVEL_CHEAT_ACTIVATED", desc="Code: continue after island 5 (title screen)" },
+        { address=0X10D099, type="u8", condition="eq", value=0X10, action="LEVEL_CHEAT_ACTIVATED", desc="Code: start with 10 million points (title screen)" },
+        { address=0X10D099, type="u8", condition="eq", value=0X20, action="LEVEL_CHEAT_ACTIVATED", desc="Code: all hidden items are money bags (title screen)" },
+        { address=0X10D099, type="u8", condition="eq", value=0X28, action="LEVEL_CHEAT_ACTIVATED", desc="Code: continue after island 5 and money bags (title screen)" },
       },
     },
     scoring = {
