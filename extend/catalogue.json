@@ -5,7 +5,7 @@
       "id": "megadrive/dune2-multiplayer",
       "system": "megadrive",
       "title": "Dune II Multiplayer",
-      "version": "0.12.5-alpha",
+      "version": "0.12.7-alpha",
       "technology": "faction-ai-replacement",
       "source": {
         "sha256": "31979d1d9a5d6fe5c9ae95f3cfc1dd6f9f51e9e075268bb8a9f9ca57da847547",
@@ -16,23 +16,23 @@
       },
       "patch": {
         "format": "ips",
-        "path": "extend/patches/megadrive/dune2-multiplayer/0.12.5-alpha.ips",
-        "sha256": "f81555c973803459ecf2c4fcc6f37a37208c69b4ab8324691bd2c1e56d1085d5",
-        "size": 441007
+        "path": "extend/patches/megadrive/dune2-multiplayer/0.12.7-alpha.ips",
+        "sha256": "066850e0514ee9140d2d6d83dc7bf4206cd85dcdb86a27d455d399c6196971b8",
+        "size": 441197
       },
       "result": {
-        "sha256": "59a114fdb05543fe68617841d5b5231846901f67a8726705650e5072ed13579d",
-        "md5": "19805a787709aa680427e9b32f0bc4b9",
+        "sha256": "135b36151a15a4d26bebf4040d58af577c7c6f060492d893034967afa42896ab",
+        "md5": "db3ab86dcc1dfed8cb83ace7d9bce252",
         "size": 2097152,
         "file": "Dune II Multiplayer (NelfePlay).md"
       },
       "core": {
         "name": "genesis_plus_gx_nelfelink",
         "sha256": [
-          "a7a30b8058799471e33ddd58fdef42e353553e62f60790f29c27cf966772777b"
+          "84754d4fa18ab06b59fb2584ff25b3d6461b0c30fdb3f02920ba57e84a7ca803"
         ]
       },
-      "min_api": "1.9.228",
+      "min_api": "1.9.229",
       "fiche": {
         "title": "Dune II",
         "media_region": "eu",
