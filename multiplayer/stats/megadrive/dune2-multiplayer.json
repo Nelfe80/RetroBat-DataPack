@@ -1,0 +1,83 @@
+{
+  "id": "megadrive/dune2-multiplayer/versus",
+  "version": 1,
+  "players": 4,
+  "signals": {
+    "epice": {
+      "source": "poll",
+      "memory": "core_map",
+      "seats": {
+        "1": "0x208FD8",
+        "2": "0x208FDC",
+        "3": "0x208FE0",
+        "4": "0x208FE4"
+      },
+      "bytes": 4,
+      "order": "be"
+    },
+    "unites": {
+      "source": "poll",
+      "memory": "core_map",
+      "seats": {
+        "1": "0x208F9A",
+        "2": "0x208FAA",
+        "3": "0x208FBA",
+        "4": "0x208FCA"
+      },
+      "bytes": 2,
+      "order": "be"
+    },
+    "batiments": {
+      "source": "poll",
+      "memory": "core_map",
+      "seats": {
+        "1": "0x208F9C",
+        "2": "0x208FAC",
+        "3": "0x208FBC",
+        "4": "0x208FCC"
+      },
+      "bytes": 2,
+      "order": "be"
+    }
+  },
+  "counters": {
+    "epice": {
+      "rule": "maximum",
+      "signal": "epice"
+    },
+    "unites_detruites": {
+      "rule": "maximum",
+      "signal": "unites"
+    },
+    "batiments_detruits": {
+      "rule": "maximum",
+      "signal": "batiments"
+    }
+  },
+  "metrics": [
+    {
+      "category": "execution",
+      "id": "unites_detruites",
+      "label": "multiplayer.stat.units_destroyed",
+      "formula": "unites_detruites",
+      "unit": "count",
+      "better": "higher"
+    },
+    {
+      "category": "efficacite",
+      "id": "batiments_detruits",
+      "label": "multiplayer.stat.structures_destroyed",
+      "formula": "batiments_detruits",
+      "unit": "count",
+      "better": "higher"
+    },
+    {
+      "category": "maitrise",
+      "id": "epice",
+      "label": "multiplayer.stat.spice_harvested",
+      "formula": "epice",
+      "unit": "points",
+      "better": "higher"
+    }
+  ]
+}
