@@ -5,7 +5,7 @@
       "id": "megadrive/dune2-multiplayer",
       "system": "megadrive",
       "title": "Dune II Multiplayer",
-      "version": "0.13.1-alpha",
+      "version": "0.13.2-alpha",
       "technology": "faction-ai-replacement",
       "source": {
         "sha256": "31979d1d9a5d6fe5c9ae95f3cfc1dd6f9f51e9e075268bb8a9f9ca57da847547",
@@ -29,10 +29,10 @@
       "core": {
         "name": "genesis_plus_gx_nelfelink",
         "sha256": [
-          "8ea29ee534a8955143cbbb670deed65b81af2d9b92d0f8a67f3ce45de58dfb23"
+          "005d7f737b2b51d8816711a159331de0e4d0d1cdc03f4f650abce96d6dc6c327"
         ]
       },
-      "min_api": "1.9.232",
+      "min_api": "1.9.234",
       "fiche": {
         "title": "Dune II",
         "media_region": "eu",
