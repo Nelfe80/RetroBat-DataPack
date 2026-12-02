@@ -2656,3 +2656,11 @@ msgstr "PLAYERDECK В МОЁМ ПРЯМОМ ЭФИРЕ"
 msgctxt "game_options"
 msgid "When ON (default), a challenge you broadcast live shows your PlayerDeck around the game in the live, when that game has a Deck and the live program is up to date (0.7.3 or later). When OFF, the live shows the game alone, as before."
 msgstr "Если включено (по умолчанию), испытание, которое вы транслируете в прямом эфире, показывает ваш PlayerDeck вокруг игры, когда у этой игры есть Deck, а программа эфира обновлена (0.7.3 или новее). Если выключено, в эфире показывается только игра, как раньше."
+
+msgctxt "game_options"
+msgid "SPECTATE MY GAMES"
+msgstr "ПОКАЗЫВАТЬ МОИ ИГРЫ ДРУГИМ АВТОМАТАМ"
+
+msgctxt "game_options"
+msgid "When ON (default), each NelfePlay World Scoring game and each challenge you launch starts as a netplay host that other cabinets can watch (spectators only: nobody can play with you, and your score stays certified). Only on the FBNeo, fceumm, Genesis Plus GX, snes9x and mGBA cores; the pause key does nothing while hosting. Who may watch is set on your NelfePlay account. When OFF, games start as before."
+msgstr "Если включено (по умолчанию), каждая игра NelfePlay World Scoring и каждый запущенный вами вызов стартуют как хост netplay, который могут смотреть другие автоматы (только зрители: играть с вами никто не может, а ваш счёт остаётся сертифицированным). Только с ядрами FBNeo, fceumm, Genesis Plus GX, snes9x и mGBA; клавиша паузы во время хостинга не работает. Кто может смотреть, задаётся в вашей учётной записи NelfePlay. Если выключено, игры запускаются как раньше."
