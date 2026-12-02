@@ -1,0 +1,18 @@
+{
+  "schema": "nelfeplay.multiplayer.start.v1",
+  "game": "snes/rock-n-roll-racing",
+  "situation": "vs-2p",
+  "description": "VS. MODE a deux, ecran de preparation de la course (START RACE), planete CHEM VI, difficulte ROOKIE, voitures d'origine (Marauder, Dirt Devil). Le heros de chaque place s'ecrit a 0x29C (place 1) et 0x29D (place 2) : valeurs 0 SNAKE SANDERS, 1 CYBERHAWK, 2 IVANZYPHER, 3 KATARINA LYONS, 4 JAKE BADLANDS, 5 TARQUINN ; lu au lancement de la course (le portrait de l'ecran de preparation reste celui de l'etat, les ecrans de fin montrent les heros ecrits). La course commence a l'appui de START sur START RACE. Pendant la course, la place 1 voit la moitie haute, la place 2 la moitie basse (lignes 0 a 109 et 114 a 223 de l'image 256x224). Fin : le compteur de tours restants de chaque voiture (0xEF1 place 1, 0xEF2 place 2) tombe a 0 a son arrivee. Contenu : Rock N' Roll Racing (USA).",
+  "state_file": "vs-2p-snes9x.state",
+  "state_sha256": "0ad8deb0034458f460bbb635fd07cf88c308a415fda495059d123315ed11b761",
+  "core": "snes9x",
+  "core_sha256": "c0ea65d8af6b8a8d99d63c391f5077d1bde4086c78e212790e41cdeb18db6c09",
+  "retroarch_version": "1.22.2",
+  "rom_sha256": "9d721753301278325c851f1843d669a697aed757dcf6495a31fc31ddf664b182",
+  "content_md5": "1978359063c02ad2badd3c0e993aca14",
+  "players_in_game": 2,
+  "bench_verification": "Fabrique au banc hors ecran (coop_rnrr.py, couloir 1, coeur snes9x de la borne) : chaque heros ecrit retrouve en jeu (12 combinaisons distinctes parmi 0 a 3, puis 4 et 5) ; netplay a deux, l'invite rejoint apres le chargement : course complete de 4 tours pilotee par l'ordinateur (poke 0xE25/0xE26 avant l'invite), arrivee et ecran de resultats identiques des deux cotes, temps d'arrivee identiques a ceux d'une instance seule, 0 desynchronisation sur 176 s ; autre essai : course a deux manettes tenues 45 s, 0 desynchronisation (02/12).",
+  "certified": false,
+  "made_utc": "2026-12-02T17:58:00Z",
+  "min_api": "1.9.128"
+}
