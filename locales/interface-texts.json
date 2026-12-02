@@ -544,7 +544,11 @@
         "multiplayer.info.classic_mode": "game menus · hardcore achievements · no ranking",
         "multiplayer.cheevos.softcore": "NelfePlay mode: your achievements are on, without hardcore (the game starts from a ready state).",
         "multiplayer.cheevos.hardcore": "Achievements in hardcore mode, on your own RetroAchievements account.",
-        "speedrun.panel.local": "local"
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Voided again: pause (x{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Voided again: fast forward (x{count}).",
+        "speedrun.msg.voided_again_slowdown": "Voided again: game slowed down (x{count}).",
+        "speedrun.msg.voided_again": "Voided again (x{count})."
     },
     "en_gb": {
         "label.metadata.name": "name",
@@ -1010,7 +1014,11 @@
         "multiplayer.info.classic_mode": "game menus · hardcore achievements · no ranking",
         "multiplayer.cheevos.softcore": "NelfePlay mode: your achievements are on, without hardcore (the game starts from a ready state).",
         "multiplayer.cheevos.hardcore": "Achievements in hardcore mode, on your own RetroAchievements account.",
-        "speedrun.panel.local": "local"
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Voided again: pause (x{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Voided again: fast forward (x{count}).",
+        "speedrun.msg.voided_again_slowdown": "Voided again: game slowed down (x{count}).",
+        "speedrun.msg.voided_again": "Voided again (x{count})."
     },
     "fr": {
         "label.metadata.name": "nom",
@@ -1652,7 +1660,11 @@
         "multiplayer.info.classic_mode": "menus du jeu · succès en hardcore · sans classement",
         "multiplayer.cheevos.softcore": "Mode NelfePlay : vos succès sont actifs, sans le hardcore (le jeu démarre d'un état prêt).",
         "multiplayer.cheevos.hardcore": "Succès en mode hardcore, sur votre propre compte RetroAchievements.",
-        "speedrun.panel.local": "local"
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Annulée encore : pause (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Annulée encore : avance rapide (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Annulée encore : jeu ralenti (×{count}).",
+        "speedrun.msg.voided_again": "Annulée encore (×{count})."
     },
     "cs_cz": {
         "label.metadata.name": "název",
@@ -1936,7 +1948,11 @@
         "multiplayer.info.classic_mode": "menús del juego · logros en hardcore · sin clasificación",
         "multiplayer.cheevos.softcore": "Modo NelfePlay: tus logros están activos, sin hardcore (el juego arranca desde un estado listo).",
         "multiplayer.cheevos.hardcore": "Logros en modo hardcore, en tu propia cuenta de RetroAchievements.",
-        "speedrun.panel.local": "local"
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Anulado otra vez: pausa (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Anulado otra vez: avance rápido (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Anulado otra vez: juego ralentizado (×{count}).",
+        "speedrun.msg.voided_again": "Anulado otra vez (×{count})."
     },
     "it": {
         "label.metadata.name": "nome",
@@ -2090,7 +2106,11 @@
         "multiplayer.info.classic_mode": "menu del gioco · obiettivi in hardcore · senza classifica",
         "multiplayer.cheevos.softcore": "Modalità NelfePlay: i tuoi obiettivi sono attivi, senza hardcore (il gioco parte da uno stato pronto).",
         "multiplayer.cheevos.hardcore": "Obiettivi in modalità hardcore, sul tuo account RetroAchievements.",
-        "speedrun.panel.local": "locale"
+        "speedrun.panel.local": "locale",
+        "speedrun.msg.voided_again_pause": "Annullato ancora: pausa (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Annullato ancora: avanzamento rapido (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Annullato ancora: gioco rallentato (×{count}).",
+        "speedrun.msg.voided_again": "Annullato ancora (×{count})."
     },
     "ja_jp": {
         "label.metadata.name": "名前",
@@ -2625,7 +2645,11 @@
         "multiplayer.info.classic_mode": "menus do jogo · conquistas em hardcore · sem classificação",
         "multiplayer.cheevos.softcore": "Modo NelfePlay: suas conquistas estão ativas, sem hardcore (o jogo começa de um estado pronto).",
         "multiplayer.cheevos.hardcore": "Conquistas em modo hardcore, na sua própria conta RetroAchievements.",
-        "speedrun.panel.local": "local"
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Anulada de novo: pausa (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Anulada de novo: avanço rápido (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Anulada de novo: jogo lento (×{count}).",
+        "speedrun.msg.voided_again": "Anulada de novo (×{count})."
     },
     "ru_ru": {
         "label.metadata.name": "название",
@@ -3288,7 +3312,11 @@
         "multiplayer.info.classic_mode": "menus do jogo · conquistas em hardcore · sem classificação",
         "multiplayer.cheevos.softcore": "Modo NelfePlay: as tuas conquistas estão ativas, sem hardcore (o jogo arranca de um estado pronto).",
         "multiplayer.cheevos.hardcore": "Conquistas em modo hardcore, na tua própria conta RetroAchievements.",
-        "speedrun.panel.local": "local"
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Anulada de novo: pausa (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Anulada de novo: avanço rápido (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Anulada de novo: jogo lento (×{count}).",
+        "speedrun.msg.voided_again": "Anulada de novo (×{count})."
     },
     "ru": {
         "label.metadata.name": "название",
