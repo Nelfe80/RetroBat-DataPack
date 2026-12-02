@@ -543,7 +543,14 @@
         "multiplayer.help.mode_nelfeplay": "NelfePlay mode",
         "multiplayer.info.classic_mode": "game menus · hardcore achievements · no ranking",
         "multiplayer.cheevos.softcore": "NelfePlay mode: your achievements are on, without hardcore (the game starts from a ready state).",
-        "multiplayer.cheevos.hardcore": "Achievements in hardcore mode, on your own RetroAchievements account."
+        "multiplayer.cheevos.hardcore": "Achievements in hardcore mode, on your own RetroAchievements account.",
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Voided again: pause (x{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Voided again: fast forward (x{count}).",
+        "speedrun.msg.voided_again_slowdown": "Voided again: game slowed down (x{count}).",
+        "speedrun.msg.voided_again": "Voided again (x{count}).",
+        "scoring.msg.challenge_no_session": "This challenge attempt could not be sent",
+        "scoring.msg.challenge_no_session_sub": "no session was received from the game, so nothing will reach the leaderboard"
     },
     "en_gb": {
         "label.metadata.name": "name",
@@ -1008,7 +1015,14 @@
         "multiplayer.help.mode_nelfeplay": "NelfePlay mode",
         "multiplayer.info.classic_mode": "game menus · hardcore achievements · no ranking",
         "multiplayer.cheevos.softcore": "NelfePlay mode: your achievements are on, without hardcore (the game starts from a ready state).",
-        "multiplayer.cheevos.hardcore": "Achievements in hardcore mode, on your own RetroAchievements account."
+        "multiplayer.cheevos.hardcore": "Achievements in hardcore mode, on your own RetroAchievements account.",
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Voided again: pause (x{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Voided again: fast forward (x{count}).",
+        "speedrun.msg.voided_again_slowdown": "Voided again: game slowed down (x{count}).",
+        "speedrun.msg.voided_again": "Voided again (x{count}).",
+        "scoring.msg.challenge_no_session": "This challenge attempt could not be sent",
+        "scoring.msg.challenge_no_session_sub": "no session was received from the game, so nothing will reach the leaderboard"
     },
     "fr": {
         "label.metadata.name": "nom",
@@ -1649,7 +1663,14 @@
         "multiplayer.help.mode_nelfeplay": "mode NelfePlay",
         "multiplayer.info.classic_mode": "menus du jeu · succès en hardcore · sans classement",
         "multiplayer.cheevos.softcore": "Mode NelfePlay : vos succès sont actifs, sans le hardcore (le jeu démarre d'un état prêt).",
-        "multiplayer.cheevos.hardcore": "Succès en mode hardcore, sur votre propre compte RetroAchievements."
+        "multiplayer.cheevos.hardcore": "Succès en mode hardcore, sur votre propre compte RetroAchievements.",
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Annulée encore : pause (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Annulée encore : avance rapide (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Annulée encore : jeu ralenti (×{count}).",
+        "speedrun.msg.voided_again": "Annulée encore (×{count}).",
+        "scoring.msg.challenge_no_session": "La tentative de ce défi n'a pas pu partir",
+        "scoring.msg.challenge_no_session_sub": "aucune session n'est arrivée du jeu : rien n'atteindra le classement"
     },
     "cs_cz": {
         "label.metadata.name": "název",
@@ -1932,7 +1953,14 @@
         "multiplayer.help.mode_nelfeplay": "modo NelfePlay",
         "multiplayer.info.classic_mode": "menús del juego · logros en hardcore · sin clasificación",
         "multiplayer.cheevos.softcore": "Modo NelfePlay: tus logros están activos, sin hardcore (el juego arranca desde un estado listo).",
-        "multiplayer.cheevos.hardcore": "Logros en modo hardcore, en tu propia cuenta de RetroAchievements."
+        "multiplayer.cheevos.hardcore": "Logros en modo hardcore, en tu propia cuenta de RetroAchievements.",
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Anulado otra vez: pausa (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Anulado otra vez: avance rápido (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Anulado otra vez: juego ralentizado (×{count}).",
+        "speedrun.msg.voided_again": "Anulado otra vez (×{count}).",
+        "scoring.msg.challenge_no_session": "El intento de este desafío no se pudo enviar",
+        "scoring.msg.challenge_no_session_sub": "el juego no transmitió ninguna sesión, así que nada llegará a la clasificación"
     },
     "it": {
         "label.metadata.name": "nome",
@@ -2085,7 +2113,14 @@
         "multiplayer.help.mode_nelfeplay": "modalità NelfePlay",
         "multiplayer.info.classic_mode": "menu del gioco · obiettivi in hardcore · senza classifica",
         "multiplayer.cheevos.softcore": "Modalità NelfePlay: i tuoi obiettivi sono attivi, senza hardcore (il gioco parte da uno stato pronto).",
-        "multiplayer.cheevos.hardcore": "Obiettivi in modalità hardcore, sul tuo account RetroAchievements."
+        "multiplayer.cheevos.hardcore": "Obiettivi in modalità hardcore, sul tuo account RetroAchievements.",
+        "speedrun.panel.local": "locale",
+        "speedrun.msg.voided_again_pause": "Annullato ancora: pausa (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Annullato ancora: avanzamento rapido (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Annullato ancora: gioco rallentato (×{count}).",
+        "speedrun.msg.voided_again": "Annullato ancora (×{count}).",
+        "scoring.msg.challenge_no_session": "Il tentativo di questa sfida non è stato inviato",
+        "scoring.msg.challenge_no_session_sub": "nessuna sessione è arrivata dal gioco, quindi nulla raggiungerà la classifica"
     },
     "ja_jp": {
         "label.metadata.name": "名前",
@@ -2619,7 +2654,14 @@
         "multiplayer.help.mode_nelfeplay": "modo NelfePlay",
         "multiplayer.info.classic_mode": "menus do jogo · conquistas em hardcore · sem classificação",
         "multiplayer.cheevos.softcore": "Modo NelfePlay: suas conquistas estão ativas, sem hardcore (o jogo começa de um estado pronto).",
-        "multiplayer.cheevos.hardcore": "Conquistas em modo hardcore, na sua própria conta RetroAchievements."
+        "multiplayer.cheevos.hardcore": "Conquistas em modo hardcore, na sua própria conta RetroAchievements.",
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Anulada de novo: pausa (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Anulada de novo: avanço rápido (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Anulada de novo: jogo lento (×{count}).",
+        "speedrun.msg.voided_again": "Anulada de novo (×{count}).",
+        "scoring.msg.challenge_no_session": "A tentativa deste desafio não pôde ser enviada",
+        "scoring.msg.challenge_no_session_sub": "nenhuma sessão chegou do jogo, então nada chegará ao ranking"
     },
     "ru_ru": {
         "label.metadata.name": "название",
@@ -3128,7 +3170,9 @@
         "leaderboard.live.followers": "フォロー中のプレイヤーのみ",
         "leaderboard.live.watch_only": "観戦のみ",
         "leaderboard.live.no_netplay": "リアクションのみ",
-        "scoring.msg.bios_missing": "このゲームにはBIOSファイル {file}({content})が必要ですが、見つかりません。{folder} にコピーしてからゲームを再起動してください。NelfePlayはBIOSファイルを提供しません。"
+        "scoring.msg.bios_missing": "このゲームにはBIOSファイル {file}({content})が必要ですが、見つかりません。{folder} にコピーしてからゲームを再起動してください。NelfePlayはBIOSファイルを提供しません。",
+        "scoring.msg.challenge_no_session": "このチャレンジの挑戦は送信できませんでした",
+        "scoring.msg.challenge_no_session_sub": "ゲームからセッションが届かなかったため、ランキングには反映されません"
     },
     "pt": {
         "label.metadata.name": "nome",
@@ -3281,7 +3325,14 @@
         "multiplayer.help.mode_nelfeplay": "modo NelfePlay",
         "multiplayer.info.classic_mode": "menus do jogo · conquistas em hardcore · sem classificação",
         "multiplayer.cheevos.softcore": "Modo NelfePlay: as tuas conquistas estão ativas, sem hardcore (o jogo arranca de um estado pronto).",
-        "multiplayer.cheevos.hardcore": "Conquistas em modo hardcore, na tua própria conta RetroAchievements."
+        "multiplayer.cheevos.hardcore": "Conquistas em modo hardcore, na tua própria conta RetroAchievements.",
+        "speedrun.panel.local": "local",
+        "speedrun.msg.voided_again_pause": "Anulada de novo: pausa (×{count}).",
+        "speedrun.msg.voided_again_fast_forward": "Anulada de novo: avanço rápido (×{count}).",
+        "speedrun.msg.voided_again_slowdown": "Anulada de novo: jogo lento (×{count}).",
+        "speedrun.msg.voided_again": "Anulada de novo (×{count}).",
+        "scoring.msg.challenge_no_session": "A tentativa deste desafio não pôde ser enviada",
+        "scoring.msg.challenge_no_session_sub": "nenhuma sessão chegou do jogo, por isso nada chegará à classificação"
     },
     "ru": {
         "label.metadata.name": "название",
