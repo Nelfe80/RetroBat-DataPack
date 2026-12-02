@@ -1,3 +1,6 @@
+-- 2026-12-02 (correctif de la pause, banc snes9x sans fenetre, ROM Rev 1 df1cc0c8) : 0x00C9 vaut 0x20 en pause MAIS AUSSI en jeu,
+--   sans START, pendant ~1 s a certains endroits de Spark Mandrill (x 0x056F et 0x05CF) : la ligne PAUSE_ON 0x00C9 "change" annulait
+--   les tentatives. PAUSE_ON porte maintenant 0x1F10 = 0x06 (0 en jeu, 6 sur l'ecran de pause des 8 stages).
 -- 2026-11-11 (speedruns, banc snes9x 1.61 sans fenetre, ROM (USA) (Rev 1) : md5 df1cc0c8..., crc32 ded53c64).
 -- Base : l'officiel du 12/07. Une ligne ajoutee pour les speedruns par stage, rien d'autre de change :
 --   0x0BAA (etat de X) vaut 0x22 pendant la descente en rayon, puis 0 a l'image ou X se pose et recoit la main (le depart des
@@ -31,7 +34,7 @@ return {
   events = {
     flow = {
       lifecycle = {
-        { address=0X00C9, type="u8", condition="change", action="PAUSE_ON", desc="0x20 when paused" },
+        { address=0X1F10, type="u8", condition="eq", value=0X06, action="PAUSE_ON", desc="6 on the pause screen (bench 2026-12-02, 8 stages); 0x00C9 also takes 0x20 in play (Spark Mandrill)" },
         { address=0X0BAA, type="u8", condition="eq", value=0X00, action="GAME_PLAYING", desc="X state: landed, player in control (bench 2026-11-11)" },
       },
     },
