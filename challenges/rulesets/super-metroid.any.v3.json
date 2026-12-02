@@ -1,0 +1,66 @@
+{
+  "challenge_id": "super-metroid.any",
+  "cores": [
+    "snes9x"
+  ],
+  "game": {
+    "rom_group": "super-metroid",
+    "system_id": "snes"
+  },
+  "kind": "speedrun_full",
+  "mem_sha256": "4734fbeb1c320795981e0aa0ca278447c32700b6e61923427c5c68e9e2e016cb",
+  "order": 1,
+  "ranking": {
+    "direction": "lower_better",
+    "metric": "frames",
+    "includes": [
+      "ch-sm-any-v1",
+      "ch-sm-any-v2"
+    ]
+  },
+  "ruleset": "ch-sm-any-v3",
+  "runtime": {
+    "frame_rate": 60.098812
+  },
+  "schema": "nelfe.challenge.v2",
+  "start": [],
+  "start_policy": "normal_boot",
+  "summary": {
+    "en": "From a new file to the destruction of Zebes, deaths allowed",
+    "fr": "D'une nouvelle partie à l'explosion de Zebes, morts permises"
+  },
+  "timing": {
+    "independent": {
+      "finish": {
+        "event": {
+          "action": "EVENT_TRIGGER",
+          "address": "0x0998",
+          "value": "0x26"
+        }
+      },
+      "start": {
+        "event": {
+          "action": "EVENT_TRIGGER",
+          "address": "0x0998",
+          "leaves": "0x1E",
+          "value": "0x1F"
+        }
+      }
+    },
+    "official": "independent"
+  },
+  "title": {
+    "en": "Full game · Any%",
+    "fr": "Jeu complet · Any%"
+  },
+  "version": 3,
+  "void": [
+    "save_state_load",
+    "rewind",
+    "runahead",
+    "fast_forward",
+    "cheats",
+    "netplay",
+    "pause_clock_gap"
+  ]
+}

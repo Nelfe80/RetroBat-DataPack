@@ -1,0 +1,79 @@
+{
+  "challenge_id": "super-metroid.ridley",
+  "cores": [
+    "snes9x"
+  ],
+  "fail": [
+    {
+      "event": {
+        "action": "EVENT_TRIGGER",
+        "address": "0x0998",
+        "value": "0x13"
+      }
+    }
+  ],
+  "game": {
+    "rom_group": "super-metroid",
+    "system_id": "snes"
+  },
+  "kind": "speedrun_boss",
+  "mem_sha256": "4734fbeb1c320795981e0aa0ca278447c32700b6e61923427c5c68e9e2e016cb",
+  "order": 6,
+  "ranking": {
+    "direction": "lower_better",
+    "metric": "frames",
+    "includes": [
+      "ch-sm-ridley-v1",
+      "ch-sm-ridley-v2"
+    ]
+  },
+  "ruleset": "ch-sm-ridley-v3",
+  "runtime": {
+    "frame_rate": 60.098812
+  },
+  "schema": "nelfe.challenge.v2",
+  "start": [],
+  "start_policy": "canonical_state",
+  "state": {
+    "file": "snes/super-metroid/ridley.state",
+    "name": "ridley-snes9x",
+    "sha256": "83fa09892df7e161ee476ae2868a0e7af7d738d7f219b2b419478a3e1f2dd40d"
+  },
+  "summary": {
+    "en": "From entering Ridley's room to its defeat, without dying, KPDR route loadout",
+    "fr": "De l'entree dans la salle de Ridley a sa mort, sans mourir, equipement de la route KPDR"
+  },
+  "timing": {
+    "independent": {
+      "finish": {
+        "event": {
+          "action": "BOSS_DEFEATED",
+          "address": "0xD82A",
+          "value": "0x01"
+        }
+      },
+      "start": {
+        "event": {
+          "action": "PROGRESSION_ZONE",
+          "address": "0x079B",
+          "value": "0xB32E"
+        }
+      }
+    },
+    "official": "independent"
+  },
+  "title": {
+    "en": "Ridley",
+    "fr": "Ridley"
+  },
+  "version": 3,
+  "void": [
+    "save_state_load",
+    "rewind",
+    "runahead",
+    "fast_forward",
+    "cheats",
+    "netplay",
+    "pause_clock_gap"
+  ]
+}

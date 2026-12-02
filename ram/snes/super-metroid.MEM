@@ -1,5 +1,6 @@
 -- mem-curator v5.0.0 (2026-07-12) profile=wrapper
 -- 2026-11-20 : added missile, super missile, power bomb, item, beam and play-time lines and the door pointer 0x078D ; removed the pose mirrors 0x0A11 and 0x0A60 (not scores) and the per-frame timers 0x1840, 0x18EE and 0x1FFA.
+-- 2026-12-02 : the collected items and beams (0x09A4, 0x09A8, 0x09A9) move to scoring.collectibles, as in Mega Man X, so that the wrapper emits its end-of-game report (a category scoring line is what makes a game reportable when the challenge has no lock or rule) ; same addresses, same values.
 return {
   game = {
     title = "Super Metroid",
@@ -64,11 +65,6 @@ return {
         { address=0X09CE, type="u8", condition="change", action="AMMO_STATE", desc="Power Bombs: current" },
         { address=0X09D0, type="u8", condition="change", action="AMMO_STATE", desc="Power Bombs: maximum (5 per tank)" },
       },
-      items = {
-        { address=0X09A4, type="u8", condition="change", action="OBJECT_INTERACTION", desc="Collected items, low byte: bit0 Varia, bit1 Spring Ball, bit2 Morph Ball, bit3 Screw Attack, bit5 Gravity" },
-        { address=0X09A8, type="u8", condition="change", action="OBJECT_INTERACTION", desc="Collected beams, low byte: bit0 Wave, bit1 Ice, bit2 Spazer, bit3 Plasma" },
-        { address=0X09A9, type="u8", condition="change", action="OBJECT_INTERACTION", desc="Collected beams, high byte: bit4 Charge" },
-      },
       weapon = {
         { address=0X09D2, type="u8", condition="change", action="WEAPON_STATE", desc="Currently Selected Weapon from the top bar, in order, 0x00 : Nothing, 0x01 : Missiles, 0x02 : Su" },
         { address=0X0CCE, type="u8", condition="change", action="WEAPON_STATE", desc="Amount of current weapon shots still active" },
@@ -76,6 +72,9 @@ return {
     },
     scoring = {
       collectibles = {
+        { address=0X09A4, type="u8", condition="change", action="AMMO_STATE", desc="Collected items, low byte: bit0 Varia, bit1 Spring Ball, bit2 Morph Ball, bit3 Screw Attack, bit5 Gravity" },
+        { address=0X09A8, type="u8", condition="change", action="AMMO_STATE", desc="Collected beams, low byte: bit0 Wave, bit1 Ice, bit2 Spazer, bit3 Plasma" },
+        { address=0X09A9, type="u8", condition="change", action="AMMO_STATE", desc="Collected beams, high byte: bit4 Charge" },
       },
     },
     combat = {
