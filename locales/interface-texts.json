@@ -538,7 +538,12 @@
         "massrun.core.finished": "FINISHED",
         "massrun.core.waiting_room": "WAITING ROOM",
         "massrun.core.explore": "YOU CAN EXPLORE THE LEVEL",
-        "massrun.core.select_back": "SELECT: BACK TO START"
+        "massrun.core.select_back": "SELECT: BACK TO START",
+        "multiplayer.help.mode_classic": "classic mode",
+        "multiplayer.help.mode_nelfeplay": "NelfePlay mode",
+        "multiplayer.info.classic_mode": "game menus · hardcore achievements · no ranking",
+        "multiplayer.cheevos.softcore": "NelfePlay mode: your achievements are on, without hardcore (the game starts from a ready state).",
+        "multiplayer.cheevos.hardcore": "Achievements in hardcore mode, on your own RetroAchievements account."
     },
     "en_gb": {
         "label.metadata.name": "name",
@@ -998,7 +1003,12 @@
         "speedrun.msg.hit_left": "Hit! {left} left",
         "speedrun.msg.hit_penalty": "Hit! +{penalty} s",
         "scoring.msg.slow_motion": "Score not sent: the game ran at {speed} of its speed ({fps} frames/s). Your display is probably set to 50 Hz: switch it to 60 Hz (PAL60, which most PAL TVs accept over RGB SCART), or play the PAL version of the game.",
-        "speedrun.msg.voided_slowdown": "Attempt voided: the game slowed down (display at 50 Hz? Set it to 60 Hz, PAL60 over RGB). Hotkey + Left: restart."
+        "speedrun.msg.voided_slowdown": "Attempt voided: the game slowed down (display at 50 Hz? Set it to 60 Hz, PAL60 over RGB). Hotkey + Left: restart.",
+        "multiplayer.help.mode_classic": "classic mode",
+        "multiplayer.help.mode_nelfeplay": "NelfePlay mode",
+        "multiplayer.info.classic_mode": "game menus · hardcore achievements · no ranking",
+        "multiplayer.cheevos.softcore": "NelfePlay mode: your achievements are on, without hardcore (the game starts from a ready state).",
+        "multiplayer.cheevos.hardcore": "Achievements in hardcore mode, on your own RetroAchievements account."
     },
     "fr": {
         "label.metadata.name": "nom",
@@ -1634,7 +1644,12 @@
         "massrun.core.finished": "ARRIVÉS",
         "massrun.core.waiting_room": "SALLE D'ATTENTE",
         "massrun.core.explore": "VOUS POUVEZ PARCOURIR LE NIVEAU",
-        "massrun.core.select_back": "SELECT : RETOUR AU DÉPART"
+        "massrun.core.select_back": "SELECT : RETOUR AU DÉPART",
+        "multiplayer.help.mode_classic": "mode classique",
+        "multiplayer.help.mode_nelfeplay": "mode NelfePlay",
+        "multiplayer.info.classic_mode": "menus du jeu · succès en hardcore · sans classement",
+        "multiplayer.cheevos.softcore": "Mode NelfePlay : vos succès sont actifs, sans le hardcore (le jeu démarre d'un état prêt).",
+        "multiplayer.cheevos.hardcore": "Succès en mode hardcore, sur votre propre compte RetroAchievements."
     },
     "cs_cz": {
         "label.metadata.name": "název",
@@ -1912,7 +1927,12 @@
         "speedrun.msg.hit_penalty": "¡Tocado! +{penalty} s",
         "scoring.msg.slow_motion": "Puntuación no enviada: el juego funcionó al {speed} de su velocidad ({fps} imágenes/s). Tu pantalla probablemente está a 50 Hz: ponla a 60 Hz (PAL60, que la mayoría de los televisores PAL aceptan por euroconector RGB) o juega la versión PAL del juego.",
         "scoring.msg.bios_missing": "Este juego necesita el archivo de BIOS {file} ({content}), que no se ha encontrado. Cópialo en {folder} y vuelve a iniciar el juego. NelfePlay no proporciona archivos de BIOS.",
-        "speedrun.msg.voided_slowdown": "Intento anulado: el juego se ralentizó (¿pantalla a 50 Hz? Ponla a 60 Hz, PAL60 por RGB). Hotkey + Izquierda: reiniciar."
+        "speedrun.msg.voided_slowdown": "Intento anulado: el juego se ralentizó (¿pantalla a 50 Hz? Ponla a 60 Hz, PAL60 por RGB). Hotkey + Izquierda: reiniciar.",
+        "multiplayer.help.mode_classic": "modo clásico",
+        "multiplayer.help.mode_nelfeplay": "modo NelfePlay",
+        "multiplayer.info.classic_mode": "menús del juego · logros en hardcore · sin clasificación",
+        "multiplayer.cheevos.softcore": "Modo NelfePlay: tus logros están activos, sin hardcore (el juego arranca desde un estado listo).",
+        "multiplayer.cheevos.hardcore": "Logros en modo hardcore, en tu propia cuenta de RetroAchievements."
     },
     "it": {
         "label.metadata.name": "nome",
@@ -2060,7 +2080,12 @@
         "speedrun.msg.hit_left": "Colpito! Ne restano {left}",
         "speedrun.msg.hit_penalty": "Colpito! +{penalty} s",
         "scoring.msg.slow_motion": "Punteggio non inviato: il gioco è andato al {speed} della sua velocità ({fps} fotogrammi/s). Il tuo schermo è probabilmente impostato a 50 Hz: passa a 60 Hz (PAL60, accettato dalla maggior parte dei televisori PAL via SCART RGB) oppure gioca la versione PAL del gioco.",
-        "speedrun.msg.voided_slowdown": "Tentativo annullato: il gioco ha rallentato (schermo a 50 Hz? Impostalo a 60 Hz, PAL60 in RGB). Hotkey + Sinistra: riavvia."
+        "speedrun.msg.voided_slowdown": "Tentativo annullato: il gioco ha rallentato (schermo a 50 Hz? Impostalo a 60 Hz, PAL60 in RGB). Hotkey + Sinistra: riavvia.",
+        "multiplayer.help.mode_classic": "modalità classica",
+        "multiplayer.help.mode_nelfeplay": "modalità NelfePlay",
+        "multiplayer.info.classic_mode": "menu del gioco · obiettivi in hardcore · senza classifica",
+        "multiplayer.cheevos.softcore": "Modalità NelfePlay: i tuoi obiettivi sono attivi, senza hardcore (il gioco parte da uno stato pronto).",
+        "multiplayer.cheevos.hardcore": "Obiettivi in modalità hardcore, sul tuo account RetroAchievements."
     },
     "ja_jp": {
         "label.metadata.name": "名前",
@@ -2589,7 +2614,12 @@
         "speedrun.msg.hit_left": "Atingido! Restam {left}",
         "speedrun.msg.hit_penalty": "Atingido! +{penalty} s",
         "scoring.msg.slow_motion": "Pontuação não enviada: o jogo rodou a {speed} da velocidade ({fps} quadros/s). Sua tela provavelmente está em 50 Hz: mude para 60 Hz (PAL60, aceito pela maioria das TVs PAL via RGB) ou jogue a versão PAL do jogo.",
-        "speedrun.msg.voided_slowdown": "Tentativa anulada: o jogo ficou lento (imagem a 50 Hz? Passe para 60 Hz, PAL60 em RGB). Hotkey + Esquerda: reiniciar."
+        "speedrun.msg.voided_slowdown": "Tentativa anulada: o jogo ficou lento (imagem a 50 Hz? Passe para 60 Hz, PAL60 em RGB). Hotkey + Esquerda: reiniciar.",
+        "multiplayer.help.mode_classic": "modo clássico",
+        "multiplayer.help.mode_nelfeplay": "modo NelfePlay",
+        "multiplayer.info.classic_mode": "menus do jogo · conquistas em hardcore · sem classificação",
+        "multiplayer.cheevos.softcore": "Modo NelfePlay: suas conquistas estão ativas, sem hardcore (o jogo começa de um estado pronto).",
+        "multiplayer.cheevos.hardcore": "Conquistas em modo hardcore, na sua própria conta RetroAchievements."
     },
     "ru_ru": {
         "label.metadata.name": "название",
@@ -3246,7 +3276,12 @@
         "speedrun.msg.hit_left": "Atingido! Restam {left}",
         "speedrun.msg.hit_penalty": "Atingido! +{penalty} s",
         "scoring.msg.slow_motion": "Pontuação não enviada: o jogo correu a {speed} da velocidade ({fps} imagens/s). O seu ecrã está provavelmente a 50 Hz: mude para 60 Hz (PAL60, que a maioria das televisões PAL aceita por SCART RGB) ou jogue a versão PAL do jogo.",
-        "speedrun.msg.voided_slowdown": "Tentativa anulada: o jogo ficou lento (imagem a 50 Hz? Passe para 60 Hz, PAL60 em RGB). Hotkey + Esquerda: reiniciar."
+        "speedrun.msg.voided_slowdown": "Tentativa anulada: o jogo ficou lento (imagem a 50 Hz? Passe para 60 Hz, PAL60 em RGB). Hotkey + Esquerda: reiniciar.",
+        "multiplayer.help.mode_classic": "modo clássico",
+        "multiplayer.help.mode_nelfeplay": "modo NelfePlay",
+        "multiplayer.info.classic_mode": "menus do jogo · conquistas em hardcore · sem classificação",
+        "multiplayer.cheevos.softcore": "Modo NelfePlay: as tuas conquistas estão ativas, sem hardcore (o jogo arranca de um estado pronto).",
+        "multiplayer.cheevos.hardcore": "Conquistas em modo hardcore, na tua própria conta RetroAchievements."
     },
     "ru": {
         "label.metadata.name": "название",
