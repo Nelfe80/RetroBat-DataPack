@@ -548,7 +548,9 @@
         "speedrun.msg.voided_again_pause": "Voided again: pause (x{count}).",
         "speedrun.msg.voided_again_fast_forward": "Voided again: fast forward (x{count}).",
         "speedrun.msg.voided_again_slowdown": "Voided again: game slowed down (x{count}).",
-        "speedrun.msg.voided_again": "Voided again (x{count})."
+        "speedrun.msg.voided_again": "Voided again (x{count}).",
+        "scoring.msg.challenge_no_session": "This challenge attempt could not be sent",
+        "scoring.msg.challenge_no_session_sub": "no session was received from the game, so nothing will reach the leaderboard"
     },
     "en_gb": {
         "label.metadata.name": "name",
@@ -1018,7 +1020,9 @@
         "speedrun.msg.voided_again_pause": "Voided again: pause (x{count}).",
         "speedrun.msg.voided_again_fast_forward": "Voided again: fast forward (x{count}).",
         "speedrun.msg.voided_again_slowdown": "Voided again: game slowed down (x{count}).",
-        "speedrun.msg.voided_again": "Voided again (x{count})."
+        "speedrun.msg.voided_again": "Voided again (x{count}).",
+        "scoring.msg.challenge_no_session": "This challenge attempt could not be sent",
+        "scoring.msg.challenge_no_session_sub": "no session was received from the game, so nothing will reach the leaderboard"
     },
     "fr": {
         "label.metadata.name": "nom",
@@ -1664,7 +1668,9 @@
         "speedrun.msg.voided_again_pause": "Annulée encore : pause (×{count}).",
         "speedrun.msg.voided_again_fast_forward": "Annulée encore : avance rapide (×{count}).",
         "speedrun.msg.voided_again_slowdown": "Annulée encore : jeu ralenti (×{count}).",
-        "speedrun.msg.voided_again": "Annulée encore (×{count})."
+        "speedrun.msg.voided_again": "Annulée encore (×{count}).",
+        "scoring.msg.challenge_no_session": "La tentative de ce défi n'a pas pu partir",
+        "scoring.msg.challenge_no_session_sub": "aucune session n'est arrivée du jeu : rien n'atteindra le classement"
     },
     "cs_cz": {
         "label.metadata.name": "název",
@@ -1952,7 +1958,9 @@
         "speedrun.msg.voided_again_pause": "Anulado otra vez: pausa (×{count}).",
         "speedrun.msg.voided_again_fast_forward": "Anulado otra vez: avance rápido (×{count}).",
         "speedrun.msg.voided_again_slowdown": "Anulado otra vez: juego ralentizado (×{count}).",
-        "speedrun.msg.voided_again": "Anulado otra vez (×{count})."
+        "speedrun.msg.voided_again": "Anulado otra vez (×{count}).",
+        "scoring.msg.challenge_no_session": "El intento de este desafío no se pudo enviar",
+        "scoring.msg.challenge_no_session_sub": "el juego no transmitió ninguna sesión, así que nada llegará a la clasificación"
     },
     "it": {
         "label.metadata.name": "nome",
@@ -2110,7 +2118,9 @@
         "speedrun.msg.voided_again_pause": "Annullato ancora: pausa (×{count}).",
         "speedrun.msg.voided_again_fast_forward": "Annullato ancora: avanzamento rapido (×{count}).",
         "speedrun.msg.voided_again_slowdown": "Annullato ancora: gioco rallentato (×{count}).",
-        "speedrun.msg.voided_again": "Annullato ancora (×{count})."
+        "speedrun.msg.voided_again": "Annullato ancora (×{count}).",
+        "scoring.msg.challenge_no_session": "Il tentativo di questa sfida non è stato inviato",
+        "scoring.msg.challenge_no_session_sub": "nessuna sessione è arrivata dal gioco, quindi nulla raggiungerà la classifica"
     },
     "ja_jp": {
         "label.metadata.name": "名前",
@@ -2649,7 +2659,9 @@
         "speedrun.msg.voided_again_pause": "Anulada de novo: pausa (×{count}).",
         "speedrun.msg.voided_again_fast_forward": "Anulada de novo: avanço rápido (×{count}).",
         "speedrun.msg.voided_again_slowdown": "Anulada de novo: jogo lento (×{count}).",
-        "speedrun.msg.voided_again": "Anulada de novo (×{count})."
+        "speedrun.msg.voided_again": "Anulada de novo (×{count}).",
+        "scoring.msg.challenge_no_session": "A tentativa deste desafio não pôde ser enviada",
+        "scoring.msg.challenge_no_session_sub": "nenhuma sessão chegou do jogo, então nada chegará ao ranking"
     },
     "ru_ru": {
         "label.metadata.name": "название",
@@ -3158,7 +3170,9 @@
         "leaderboard.live.followers": "フォロー中のプレイヤーのみ",
         "leaderboard.live.watch_only": "観戦のみ",
         "leaderboard.live.no_netplay": "リアクションのみ",
-        "scoring.msg.bios_missing": "このゲームにはBIOSファイル {file}({content})が必要ですが、見つかりません。{folder} にコピーしてからゲームを再起動してください。NelfePlayはBIOSファイルを提供しません。"
+        "scoring.msg.bios_missing": "このゲームにはBIOSファイル {file}({content})が必要ですが、見つかりません。{folder} にコピーしてからゲームを再起動してください。NelfePlayはBIOSファイルを提供しません。",
+        "scoring.msg.challenge_no_session": "このチャレンジの挑戦は送信できませんでした",
+        "scoring.msg.challenge_no_session_sub": "ゲームからセッションが届かなかったため、ランキングには反映されません"
     },
     "pt": {
         "label.metadata.name": "nome",
@@ -3316,7 +3330,9 @@
         "speedrun.msg.voided_again_pause": "Anulada de novo: pausa (×{count}).",
         "speedrun.msg.voided_again_fast_forward": "Anulada de novo: avanço rápido (×{count}).",
         "speedrun.msg.voided_again_slowdown": "Anulada de novo: jogo lento (×{count}).",
-        "speedrun.msg.voided_again": "Anulada de novo (×{count})."
+        "speedrun.msg.voided_again": "Anulada de novo (×{count}).",
+        "scoring.msg.challenge_no_session": "A tentativa deste desafio não pôde ser enviada",
+        "scoring.msg.challenge_no_session_sub": "nenhuma sessão chegou do jogo, por isso nada chegará à classificação"
     },
     "ru": {
         "label.metadata.name": "название",
