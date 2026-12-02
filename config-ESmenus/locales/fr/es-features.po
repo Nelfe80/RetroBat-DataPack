@@ -2695,3 +2695,11 @@ msgstr "RETROARCH NELFEPLAY"
 msgctxt "game_options"
 msgid "When ON (default), the NelfePlay build of RetroArch 1.22.2 replaces retroarch.exe when no game is running: same version, same DLLs, same replays, with three upstream fixes (replays of large game states, status command, netplay host). The official RetroBat file is kept and comes back as soon as this is turned OFF. Sources: github.com/Nelfe80/RetroArch, tag v1.22.2-nelfeplay.1."
 msgstr "Si activé (par défaut), la version NelfePlay de RetroArch 1.22.2 remplace retroarch.exe quand aucun jeu ne tourne : même version, mêmes DLL, mêmes replays, avec trois correctifs de l'amont (replays des gros états de jeu, commande d'état, hôte netplay). Le fichier officiel de RetroBat est gardé et revient dès que l'option est désactivée. Sources : github.com/Nelfe80/RetroArch, tag v1.22.2-nelfeplay.1."
+
+msgctxt "game_options"
+msgid "SPECTATE MY GAMES"
+msgstr "REGARDER MES PARTIES SUR BORNE"
+
+msgctxt "game_options"
+msgid "When ON (default), each NelfePlay World Scoring game and each challenge you launch starts as a netplay host that other cabinets can watch (spectators only: nobody can play with you, and your score stays certified). Only on the FBNeo, fceumm, Genesis Plus GX, snes9x and mGBA cores; the pause key does nothing while hosting. Who may watch is set on your NelfePlay account. When OFF, games start as before."
+msgstr "Si activé (par défaut), chaque partie du World Scoring NelfePlay et chaque défi que vous lancez démarre en hôte netplay, que d'autres bornes peuvent regarder (spectateurs seulement : personne ne peut jouer avec vous, et votre score reste certifié). Seulement avec les cœurs FBNeo, fceumm, Genesis Plus GX, snes9x et mGBA ; la touche pause ne fait rien pendant l'hébergement. Qui peut regarder se règle sur votre compte NelfePlay. Désactivé : les parties démarrent comme avant."

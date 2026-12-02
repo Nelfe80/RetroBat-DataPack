@@ -2656,3 +2656,11 @@ msgstr "PLAYERDECK EN MI DIRECTO"
 msgctxt "game_options"
 msgid "When ON (default), a challenge you broadcast live shows your PlayerDeck around the game in the live, when that game has a Deck and the live program is up to date (0.7.3 or later). When OFF, the live shows the game alone, as before."
 msgstr "Si está activado (por defecto), un desafío que emites en directo muestra tu PlayerDeck alrededor del juego, cuando ese juego tiene un Deck y el programa del directo está al día (0.7.3 o posterior). Si está desactivado, el directo muestra solo el juego, como antes."
+
+msgctxt "game_options"
+msgid "SPECTATE MY GAMES"
+msgstr "VER MIS PARTIDAS EN OTRA RECREATIVA"
+
+msgctxt "game_options"
+msgid "When ON (default), each NelfePlay World Scoring game and each challenge you launch starts as a netplay host that other cabinets can watch (spectators only: nobody can play with you, and your score stays certified). Only on the FBNeo, fceumm, Genesis Plus GX, snes9x and mGBA cores; the pause key does nothing while hosting. Who may watch is set on your NelfePlay account. When OFF, games start as before."
+msgstr "Si está activado (por defecto), cada partida del World Scoring de NelfePlay y cada desafío que lances empieza como anfitrión de netplay que otras recreativas pueden ver (solo espectadores: nadie puede jugar contigo y tu puntuación sigue certificada). Solo con los núcleos FBNeo, fceumm, Genesis Plus GX, snes9x y mGBA; la tecla de pausa no hace nada mientras se aloja. Quién puede mirar se ajusta en tu cuenta NelfePlay. Desactivado: las partidas empiezan como antes."
