@@ -1,6 +1,7 @@
 {
  "schema_version": 1,
- "revision": "adventure-mgba-2026-11-28.1",
+ "revision": "adventure-2026-12-03.3",
+ "relay_fallbacks": [],
  "collection": "adventure",
  "cores": {
   "gba": {
@@ -28,7 +29,8 @@
   },
   "megadrive": {
    "core": "genesis_plus_gx"
-  }
+  },
+  "devilutionx": {"core": "devilutionx_nelfeplay", "options": {"devilutionx_nelfeplay_mode": "diablo", "devilutionx_nelfeplay_netplay": "enabled", "devilutionx_nelfeplay_session": "play", "devilutionx_nelfeplay_party": "auto", "devilutionx_nelfeplay_adventure": "on", "devilutionx_nelfeplay_players": "{players}", "devilutionx_nelfeplay_class": "ask", "devilutionx_nelfeplay_difficulty": "normal", "devilutionx_nelfeplay_checkpoint": "none", "devilutionx_nelfeplay_recording": "off"}, "seat_options": {"devilutionx_nelfeplay_seat": "{seat}"}}
  },
  "games": [
   {
@@ -618,6 +620,7 @@
    ],
    "adventure": {
     "core_sha256": "cf385d9421d5ad130cd854adc466444ffd84baed2c375630ab0afa84be8eca44",
+    "twin_states": "proven",
     "resume": {
      "same_players": "state",
      "other_players": "new_start_plus_cartridge_save"
@@ -1320,6 +1323,7 @@
    ],
    "adventure": {
     "core_sha256": "cf385d9421d5ad130cd854adc466444ffd84baed2c375630ab0afa84be8eca44",
+    "twin_states": "proven",
     "resume": {
      "same_players": "state",
      "other_players": "new_start_plus_cartridge_save"
@@ -2011,6 +2015,7 @@
    ],
    "adventure": {
     "core_sha256": "cf385d9421d5ad130cd854adc466444ffd84baed2c375630ab0afa84be8eca44",
+    "twin_states": "proven",
     "resume": {
      "same_players": "state",
      "other_players": "new_start_plus_cartridge_save"
@@ -2298,6 +2303,7 @@
    ],
    "adventure": {
     "core_sha256": "c0ea65d8af6b8a8d99d63c391f5077d1bde4086c78e212790e41cdeb18db6c09",
+    "twin_states": "proven",
     "cartridge_save": {
      "console": 1,
      "file": "{rom}.srm",
@@ -2496,6 +2502,7 @@
    ],
    "adventure": {
     "core_sha256": "a28e8f2a1606b3bf12f61b96434e2ce85222d2a2f898537f571af150fda9ad28",
+    "twin_states": "proven",
     "cartridge_save": {
      "console": 1,
      "file": null,
@@ -2508,6 +2515,14 @@
     },
     "new_start": "start"
    }
+  },
+  {
+   "id": "devilutionx/diablo", "system": "devilutionx", "name": "Diablo", "family": "coop", "players": {"min": 2, "max": 4}, "level": "classique",
+   "core": "devilutionx_nelfeplay",
+   "content": {"md5": ["011bc6518e6166206231080a4440b373"], "crc": ["0dd2399f"], "size": [517501282]},
+   "min_api": "1.9.238",
+   "identity_file": "devilutionx-nelfeplay/diablo/adventure/player.ini",
+   "adventure": {"core_sha256": "97adca943e2d0e0f250378329002aed07eb5c49d3df0197fc2648d099c532bd1", "heroes": true, "group_save": {"kind": "core_bundle", "dir": "devilutionx-nelfeplay/diablo/adventure", "file": "group.npa", "status": "status.json", "request": "save.request", "end_wait_s": 30}, "resume": {"same_players": "core_exact_world", "other_players": "core_new_party_heroes_kept"}, "note": "sauvegarde de groupe portee par le coeur DevilutionX NelfePlay (nelfeplay.6) : group.npa ecrit par le coeur de l'hote et envoye en entier a chaque joueur par le netplay (meme empreinte chez tous), pose avant le lancement chez l'hote, deposee au registre par l'hote seul ; ni etat RetroArch ni sauvegarde de cartouche ; n'importe quel membre heberge ; copie d'aventure : un remplacant joue le heros de l'absent dans la copie, monde exact ; autre ensemble de places = partie neuve, heros gardes (le coeur decide, pas l'API)"}
   }
  ]
 }
