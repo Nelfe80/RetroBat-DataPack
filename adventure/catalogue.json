@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "revision": "adventure-mgba-2026-11-28.1",
+ "revision": "adventure-2026-12-03.1",
  "collection": "adventure",
  "cores": {
   "gba": {
@@ -28,7 +28,8 @@
   },
   "megadrive": {
    "core": "genesis_plus_gx"
-  }
+  },
+  "devilutionx": {"core": "devilutionx_nelfeplay", "options": {"devilutionx_nelfeplay_mode": "diablo", "devilutionx_nelfeplay_netplay": "enabled", "devilutionx_nelfeplay_session": "play", "devilutionx_nelfeplay_party": "auto", "devilutionx_nelfeplay_adventure": "on", "devilutionx_nelfeplay_players": "{players}", "devilutionx_nelfeplay_class": "ask", "devilutionx_nelfeplay_difficulty": "normal", "devilutionx_nelfeplay_checkpoint": "none", "devilutionx_nelfeplay_recording": "off"}, "seat_options": {"devilutionx_nelfeplay_seat": "{seat}"}}
  },
  "games": [
   {
@@ -2508,6 +2509,14 @@
     },
     "new_start": "start"
    }
+  },
+  {
+   "id": "devilutionx/diablo", "system": "devilutionx", "name": "Diablo", "family": "coop", "players": {"min": 2, "max": 4}, "level": "classique",
+   "core": "devilutionx_nelfeplay",
+   "content": {"md5": ["011bc6518e6166206231080a4440b373"], "crc": ["0dd2399f"], "size": [517501282]},
+   "min_api": "1.9.238",
+   "identity_file": "devilutionx-nelfeplay/diablo/adventure/player.ini",
+   "adventure": {"core_sha256": "d49845d8086b9938e882b6f6c436850705614ad46f9dbc71f475332d38222bad", "group_save": {"kind": "core_bundle", "dir": "devilutionx-nelfeplay/diablo/adventure", "file": "group.npa", "status": "status.json", "request": "save.request", "end_wait_s": 30}, "resume": {"same_players": "core_exact_world", "other_players": "core_new_party_heroes_kept"}, "note": "sauvegarde de groupe portee par le coeur DevilutionX NelfePlay (nelfeplay.5) : group.npa ecrit par le coeur de l'hote, pose avant le lancement, depose au site a chaque changement ; ni etat RetroArch ni sauvegarde de cartouche ; n'importe quel membre heberge ; autre nombre de joueurs = partie neuve, heros gardes (le coeur decide, pas l'API)"}
   }
  ]
 }
