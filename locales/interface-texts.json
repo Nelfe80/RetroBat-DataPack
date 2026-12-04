@@ -248,7 +248,7 @@
         "multiplayer.refused.session_open": "A session of this adventure is already open",
         "multiplayer.refused.object_missing": "The saved game is not on NelfePlay yet, try again",
         "adventure.tab.resume": "ADVENTURE",
-        "adventure.tab.new": "NEW ADVENTURE (HOLD A)",
+        "adventure.tab.new": "NEW ADVENTURE",
         "multiplayer.voice.mic_on": "MIC ON",
         "multiplayer.voice.mic_off": "MIC OFF",
         "multiplayer.voice.sound_off": "VOICE SOUND OFF",
@@ -601,7 +601,9 @@
         "adventure.help.decline": "DECLINE",
         "multiplayer.invitation.panel": "{player} invites you: hold A to join, X to decline",
         "multiplayer.invitation.panel_join": "{player} invites you: hold A to join",
-        "multiplayer.help.join_invitation": "hold: join"
+        "multiplayer.help.join_invitation": "hold: join",
+        "adventure.help.start": "hold: start",
+        "adventure.refused.waiting_players": "Waiting for at least one more player to start"
     },
     "en_gb": {
         "label.metadata.name": "name",
@@ -852,7 +854,7 @@
         "multiplayer.refused.session_open": "A session of this adventure is already open",
         "multiplayer.refused.object_missing": "The saved game is not on NelfePlay yet, try again",
         "adventure.tab.resume": "ADVENTURE",
-        "adventure.tab.new": "NEW ADVENTURE (HOLD A)",
+        "adventure.tab.new": "NEW ADVENTURE",
         "multiplayer.voice.mic_on": "MIC ON",
         "multiplayer.voice.mic_off": "MIC OFF",
         "multiplayer.voice.sound_off": "VOICE SOUND OFF",
@@ -1124,7 +1126,9 @@
         "adventure.help.decline": "DECLINE",
         "multiplayer.invitation.panel": "{player} invites you: hold A to join, X to decline",
         "multiplayer.invitation.panel_join": "{player} invites you: hold A to join",
-        "multiplayer.help.join_invitation": "hold: join"
+        "multiplayer.help.join_invitation": "hold: join",
+        "adventure.help.start": "hold: start",
+        "adventure.refused.waiting_players": "Waiting for at least one more player to start"
     },
     "fr": {
         "label.metadata.name": "nom",
@@ -1375,7 +1379,7 @@
         "multiplayer.refused.session_open": "Une séance de cette aventure est déjà ouverte",
         "multiplayer.refused.object_missing": "La sauvegarde n'est pas encore chez NelfePlay, réessayez",
         "adventure.tab.resume": "AVENTURE",
-        "adventure.tab.new": "NOUVELLE AVENTURE (A MAINTENU)",
+        "adventure.tab.new": "NOUVELLE AVENTURE",
         "multiplayer.voice.mic_on": "MICRO ACTIVE",
         "multiplayer.voice.mic_off": "MICRO COUPE",
         "multiplayer.voice.sound_off": "SON DU VOCAL COUPE",
@@ -1823,7 +1827,9 @@
         "adventure.help.decline": "REFUSER",
         "multiplayer.invitation.panel": "{player} t'invite : A maintenu pour rejoindre, X pour refuser",
         "multiplayer.invitation.panel_join": "{player} t'invite : A maintenu pour rejoindre",
-        "multiplayer.help.join_invitation": "maintenu : rejoindre"
+        "multiplayer.help.join_invitation": "maintenu : rejoindre",
+        "adventure.help.start": "maintenu : partir",
+        "adventure.refused.waiting_players": "Il faut au moins un joueur de plus pour partir"
     },
     "cs_cz": {
         "label.metadata.name": "název",
