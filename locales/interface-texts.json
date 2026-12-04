@@ -591,7 +591,17 @@
         "speedrun.msg.voided_again_slowdown": "Voided again: game slowed down (x{count}).",
         "speedrun.msg.voided_again": "Voided again (x{count}).",
         "scoring.msg.challenge_no_session": "This challenge attempt could not be sent",
-        "scoring.msg.challenge_no_session_sub": "no session was received from the game, so nothing will reach the leaderboard"
+        "scoring.msg.challenge_no_session_sub": "no session was received from the game, so nothing will reach the leaderboard",
+        "invitation.notify.adventure": "{player} invites you to ADVENTURE: {game} · {adventure}",
+        "invitation.notify.multiplayer": "{player} invites you to MULTIPLAYER: {game}",
+        "invitation.elsewhere.hint": "Open the {panel} panel of this game.",
+        "adventure.invitation.from": "from {player}",
+        "adventure.invitation.declined": "DECLINED",
+        "adventure.help.join": "join",
+        "adventure.help.decline": "DECLINE",
+        "multiplayer.invitation.panel": "{player} invites you: hold A to join, X to decline",
+        "multiplayer.invitation.panel_join": "{player} invites you: hold A to join",
+        "multiplayer.help.join_invitation": "hold: join"
     },
     "en_gb": {
         "label.metadata.name": "name",
@@ -1104,7 +1114,17 @@
         "speedrun.msg.voided_again_slowdown": "Voided again: game slowed down (x{count}).",
         "speedrun.msg.voided_again": "Voided again (x{count}).",
         "scoring.msg.challenge_no_session": "This challenge attempt could not be sent",
-        "scoring.msg.challenge_no_session_sub": "no session was received from the game, so nothing will reach the leaderboard"
+        "scoring.msg.challenge_no_session_sub": "no session was received from the game, so nothing will reach the leaderboard",
+        "invitation.notify.adventure": "{player} invites you to ADVENTURE: {game} · {adventure}",
+        "invitation.notify.multiplayer": "{player} invites you to MULTIPLAYER: {game}",
+        "invitation.elsewhere.hint": "Open the {panel} panel of this game.",
+        "adventure.invitation.from": "from {player}",
+        "adventure.invitation.declined": "DECLINED",
+        "adventure.help.join": "join",
+        "adventure.help.decline": "DECLINE",
+        "multiplayer.invitation.panel": "{player} invites you: hold A to join, X to decline",
+        "multiplayer.invitation.panel_join": "{player} invites you: hold A to join",
+        "multiplayer.help.join_invitation": "hold: join"
     },
     "fr": {
         "label.metadata.name": "nom",
@@ -1793,7 +1813,17 @@
         "speedrun.msg.voided_again_slowdown": "Annulée encore : jeu ralenti (×{count}).",
         "speedrun.msg.voided_again": "Annulée encore (×{count}).",
         "scoring.msg.challenge_no_session": "La tentative de ce défi n'a pas pu partir",
-        "scoring.msg.challenge_no_session_sub": "aucune session n'est arrivée du jeu : rien n'atteindra le classement"
+        "scoring.msg.challenge_no_session_sub": "aucune session n'est arrivée du jeu : rien n'atteindra le classement",
+        "invitation.notify.adventure": "{player} t'invite en ADVENTURE : {game} · {adventure}",
+        "invitation.notify.multiplayer": "{player} t'invite en MULTIPLAYER : {game}",
+        "invitation.elsewhere.hint": "Ouvre le panneau {panel} de ce jeu.",
+        "adventure.invitation.from": "de {player}",
+        "adventure.invitation.declined": "REFUSÉE",
+        "adventure.help.join": "rejoindre",
+        "adventure.help.decline": "REFUSER",
+        "multiplayer.invitation.panel": "{player} t'invite : A maintenu pour rejoindre, X pour refuser",
+        "multiplayer.invitation.panel_join": "{player} t'invite : A maintenu pour rejoindre",
+        "multiplayer.help.join_invitation": "maintenu : rejoindre"
     },
     "cs_cz": {
         "label.metadata.name": "název",
