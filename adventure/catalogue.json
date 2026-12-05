@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "revision": "adventure-2026-12-05.1",
+ "revision": "adventure-2026-12-05.2",
  "relay_fallbacks": [],
  "collection": "adventure",
  "cores": {
@@ -2521,9 +2521,9 @@
    "core": "devilutionx_nelfeplay",
    "heroes": {"universe": "diablo"},
    "content": {"md5": ["011bc6518e6166206231080a4440b373"], "crc": ["0dd2399f"], "size": [517501282]},
-   "min_api": "1.9.238",
+   "min_api": "1.9.242",
    "identity_file": "devilutionx-nelfeplay/diablo/adventure/player.ini",
-   "adventure": {"core_sha256": "97adca943e2d0e0f250378329002aed07eb5c49d3df0197fc2648d099c532bd1", "heroes": true, "group_save": {"kind": "core_bundle", "dir": "devilutionx-nelfeplay/diablo/adventure", "file": "group.npa", "status": "status.json", "request": "save.request", "end_wait_s": 30}, "resume": {"same_players": "core_exact_world", "other_players": "core_new_party_heroes_kept"}, "note": "sauvegarde de groupe portee par le coeur DevilutionX NelfePlay (nelfeplay.6) : group.npa ecrit par le coeur de l'hote et envoye en entier a chaque joueur par le netplay (meme empreinte chez tous), pose avant le lancement chez l'hote, deposee au registre par l'hote seul ; ni etat RetroArch ni sauvegarde de cartouche ; n'importe quel membre heberge ; copie d'aventure : un remplacant joue le heros de l'absent dans la copie, monde exact ; autre ensemble de places = partie neuve, heros gardes (le coeur decide, pas l'API)"}
+   "adventure": {"core_sha256": "af8e1f4e585e26f654e1945e9f572beded49d3b77f4da6ea1e7916ff5c46bb33", "heroes": true, "group_save": {"kind": "core_bundle", "dir": "devilutionx-nelfeplay/diablo/adventure", "file": "group.npa", "status": "status.json", "request": "save.request", "end_wait_s": 30}, "resume": {"same_players": "core_exact_world", "other_players": "core_new_party_heroes_kept"}, "note": "sauvegarde de groupe portee par le coeur DevilutionX NelfePlay (nelfeplay.9) : group.npa ecrit par le coeur de l'hote et envoye en entier a chaque joueur par le netplay (meme empreinte chez tous), pose avant le lancement chez l'hote, deposee au registre par l'hote seul ; ni etat RetroArch ni sauvegarde de cartouche ; n'importe quel membre heberge ; copie d'aventure : un remplacant joue le heros de l'absent dans la copie, monde exact ; autre ensemble de places = partie neuve, heros gardes (le coeur decide, pas l'API)"}
   }
  ]
 }
