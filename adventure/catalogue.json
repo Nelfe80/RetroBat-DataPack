@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "revision": "adventure-2026-12-03.3",
+ "revision": "adventure-2026-12-05.1",
  "relay_fallbacks": [],
  "collection": "adventure",
  "cores": {
@@ -2519,6 +2519,7 @@
   {
    "id": "devilutionx/diablo", "system": "devilutionx", "name": "Diablo", "family": "coop", "players": {"min": 2, "max": 4}, "level": "classique",
    "core": "devilutionx_nelfeplay",
+   "heroes": {"universe": "diablo"},
    "content": {"md5": ["011bc6518e6166206231080a4440b373"], "crc": ["0dd2399f"], "size": [517501282]},
    "min_api": "1.9.238",
    "identity_file": "devilutionx-nelfeplay/diablo/adventure/player.ini",
