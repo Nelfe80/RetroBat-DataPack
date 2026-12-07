@@ -2719,3 +2719,11 @@ msgstr "DOUX"
 msgctxt "game_options"
 msgid "LOUD"
 msgstr "FORT"
+
+msgctxt "game_options"
+msgid "NELFEPLAY LIVE THEME DATA"
+msgstr "DONNÉES NELFEPLAY DANS LE THÈME"
+
+msgctxt "game_options"
+msgid "OFF by default. Only for the NelfePlay build of EmulationStation (the fork with theme data). When ON, the cabinet sends NelfePlay live data (open rooms, players waiting, free slots) to your theme, which shows it only if it uses the NelfePlay keys. When ON and the fork is installed, APIExpose also turns on the fork's own external API option, which takes effect the next time EmulationStation starts. Nothing is sent during a game, and nothing happens with the standard EmulationStation."
+msgstr "Désactivé par défaut. Seulement pour la version NelfePlay d'EmulationStation (le fork avec les données de thème). Si activé, la borne envoie à votre thème les données NelfePlay en direct (salles ouvertes, joueurs qui attendent, places libres) ; il ne les montre que s'il utilise les clés NelfePlay. Si activé et que le fork est installé, APIExpose allume aussi l'option d'API externe du fork, qui prend effet au prochain démarrage d'EmulationStation. Rien n'est envoyé pendant une partie, et rien ne se passe avec l'EmulationStation standard."
